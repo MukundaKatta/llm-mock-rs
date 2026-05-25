@@ -1,0 +1,13 @@
+[package]
+name = "llm-mock"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic mock LLM for testing agent pipelines"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/llm-mock-rs"
+keywords = ["llm", "mock", "testing", "agent", "deterministic"]
+categories = ["development-tools"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
+serde_json = "1"
