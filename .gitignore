@@ -1,1 +1,4 @@
 /target
+
+# Cargo.lock is intentionally not committed for a library crate
+Cargo.lock
